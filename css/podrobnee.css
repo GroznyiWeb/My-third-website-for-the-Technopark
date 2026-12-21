@@ -11,7 +11,7 @@ html {
 
 /* 
    ФОНЫ СТРАНИЦ
-   
+
     Общий класс для всех страниц с фоновой картинкой */
 .wrap_podrobno_all_page {
     min-height: 100vh;
@@ -36,6 +36,100 @@ html {
 .wrap_podrobno-chapskie {
     background-image: url(../img_podrobnee/chapskie.jpg);
 }
+
+.wrap_podrobno-vishya{
+
+    background-image: url(../img_podrobnee/visnaaa.webp);
+
+}
+
+.wrap_podrobno-rum{
+    background-image: url(../img_podrobnee/rum_fon.png);
+}
+
+
+.wrap_podrobno-kozel{
+    background-image: url(../img_podrobnee/kozel_main.jpg);
+}
+
+.wrap_podrobno-got{
+    background-image: url(../img_podrobnee/gotFon.jpg);
+}
+
+.wrap_podrobno-mir{
+    background-image: url(../img_podrobnee/fotoMir.jpg);
+}
+
+.wrap_podrobno-golsh{
+    background-image: url(../img_podrobnee/golshFon.jpg);
+}
+
+.wrap_podrobno-lida{
+    background-image: url(../img_podrobnee/lidaFon.jpg);
+}
+
+.wrap_podrobno-krevo{
+    background-image: url(../img_podrobnee/krevoFon.webp);
+}
+
+.wrap_podrobno-smolia{
+    background-image: url(../img_podrobnee/smolianFon.jpg);
+}
+
+.wrap_podrobno-sofia{
+    background-image: url(../img_podrobnee/sofiaFon.jpg);
+}
+
+.wrap_podrobno-spasi{
+    background-image: url(../img_podrobnee/spasiFon.jpg);
+}
+
+.wrap_podrobno-tiser{
+    background-image: url(../img_podrobnee/tiserFon.jpg);
+}
+
+
+.wrap_podrobno-bihov{
+    background-image: url(../img_podrobnee/bihovFon.jpg);
+}
+
+.wrap_podrobno-bulka{
+    background-image: url(../img_podrobnee/bulksFon.jpg);
+}
+
+.wrap_podrobno-potop{
+    background-image: url(../img_podrobnee/potopFon.webp);
+}
+
+.wrap_podrobno-bobr{
+    background-image: url(../img_podrobnee/bobrFon.jpg);
+}
+
+.wrap_podrobno-vesa{
+    background-image: url(../img_podrobnee/belVejaFon.jpg);
+}
+
+
+.wrap_podrobno-kossovo{
+    background-image: url(../img_podrobnee/kosFon.jpg);
+}
+
+
+
+.wrap_podrobno-krepost{
+    background-image: url(../img_podrobnee/brestFon.jpg);
+}
+
+
+.wrap_podrobno-rujan{
+    background-image: url(../img_podrobnee/rujanFon.jpg);
+}
+
+
+
+
+
+
 
 
 /* 
@@ -97,16 +191,16 @@ html {
 }
 
 /* 
-   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ 
+   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ (Мобильная версия)
   */
 @media (max-width: 768px) {
     /* На телефонах белый блок теперь занимает ровно 100% экрана */
     .quiz-container {
         width: 100%; 
-        padding: 10px; /* Уменьшаю внутренние отступы, чтобы контент не прилипал к краям */
+        padding: 10px; /* Уменьшили внутренние отступы, чтобы контент не прилипал к краям */
     }
     
-    /* Карта и видео занимают 100% ширины от белого блока */
+    /* Карта и видео занимают 100% ширины этого белого блока */
     #map, 
     .video_div {
         width: 100%; 
